@@ -1,0 +1,41 @@
+name: Bug report
+description: Something doesn't work as it should.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Issues are public. Never paste passwords, sign-in codes or the content of private emails.
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Device
+      options: [Windows, Android]
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes:
+      label: App version
+      description: Windows Settings → About, or Android Settings → About.
+      placeholder: 1.0.26.51212
+    validations: { required: true }
+  - type: dropdown
+    id: account
+    attributes:
+      label: Mail account type
+      options: [Gmail, Outlook / Microsoft 365, Other (IMAP), Not about an account]
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What you did, what you expected, and what happened instead.
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to make it happen again
+      placeholder: "1. Open …\n2. Click …"
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or error text
+      description: Hide any email addresses or message text you don't want public.
